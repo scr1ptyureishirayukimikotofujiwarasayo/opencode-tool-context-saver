@@ -1,0 +1,28 @@
+{
+  "name": "opencode-tool-context-saver",
+  "version": "0.1.0",
+  "description": "Reduce OpenCode input costs by routing tool definitions through Code Mode",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "code-mode",
+    "context",
+    "token-cost"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
